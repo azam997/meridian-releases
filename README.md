@@ -7,6 +7,6 @@ rotation-efficiency analyzer.
 
 Installed apps auto-update from this repo's release feed.
 
-- **Source code**: <https://github.com/azam997/meridian>
+- **Source code**: <https://github.com/azam997/meridian> - has a readme with more information
 - **Bug reports**: use **Submit Feedback** inside the app (it bundles diagnostics
   and prefills an issue here), or open an issue directly.
